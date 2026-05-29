@@ -1,0 +1,4 @@
+window_size_sec,abnormal_period_count,max_pps,max_bps,conclusion_consistent
+1,35,5454.0,32195800.0,True
+10,18,2959.8,24134911.2,True
+30,11,2254.2,17753991.466666665,True

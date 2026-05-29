@@ -1,0 +1,22 @@
+metric_group,metric_name,comparison_item,abnormal_value,stable_value,delta,ratio,abnormal_count,stable_count,abnormal_window_count,stable_window_count,notes
+protocol_distribution,packet_share,TCP,0.716361044237011,0.9367924528301886,-0.22043140859317767,0.7646955759226904,1302411,2979,674,674,Packet share by protocol family; categories are emitted even when count is zero.
+protocol_distribution,packet_share,UDP,0.2575396308109651,0.061949685534591195,0.1955899452763739,4.157238710552634,468231,197,674,674,Packet share by protocol family; categories are emitted even when count is zero.
+protocol_distribution,packet_share,ICMP,0.023871716133333113,0.0,0.023871716133333113,,43401,0,674,674,Packet share by protocol family; categories are emitted even when count is zero.
+protocol_distribution,packet_share,OTHER,0.002227608818690793,0.0012578616352201257,0.0009697471834706672,1.7709490108591806,4050,4,674,674,Packet share by protocol family; categories are emitted even when count is zero.
+packet_length,avg_pkt_len_mean,avg_pkt_len,880.2934186669246,237.97471068036953,642.3187079865551,3.699104901315633,,,674,674,Window packet-length statistics summarized over traffic-bearing windows.
+packet_length,min_pkt_len_min,min_pkt_len,64.0,64.0,0.0,1.0,,,674,674,Window packet-length statistics summarized over traffic-bearing windows.
+packet_length,max_pkt_len_max,max_pkt_len,59821.0,7363.0,52458.0,8.12454162705419,,,674,674,Window packet-length statistics summarized over traffic-bearing windows.
+packet_length,p50_pkt_len_mean,p50_pkt_len,431.65281899109794,132.60163204747775,299.0511869436202,3.255260228143689,,,674,674,Window packet-length statistics summarized over traffic-bearing windows.
+packet_length,p90_pkt_len_mean,p90_pkt_len,2094.5028189910986,476.0608308605341,1618.4419881305644,4.399653748461192,,,674,674,Window packet-length statistics summarized over traffic-bearing windows.
+rate,pps_mean,pps,1017.2834322453017,4.040059347181009,1013.2433728981207,251.79913086057047,,,674,674,Rate and volume metrics use the full selected abnormal/stable window sets.
+rate,pps_max,pps,5454.0,25.0,5429.0,218.16,,,674,674,Rate and volume metrics use the full selected abnormal/stable window sets.
+rate,bps_mean,bps,6746470.542433235,11890.289614243324,6734580.252818991,567.3932899289239,,,674,674,Rate and volume metrics use the full selected abnormal/stable window sets.
+rate,bps_max,bps,32195800.0,119224.0,32076576.0,270.04462188821043,,,674,674,Rate and volume metrics use the full selected abnormal/stable window sets.
+rate,packet_count_total,packet_count,1818093.0,3180.0,1814913.0,571.7273584905661,,,674,674,Rate and volume metrics use the full selected abnormal/stable window sets.
+rate,packet_count_mean,packet_count,2697.467359050445,4.718100890207715,2692.7492581602373,571.727358490566,,,674,674,Rate and volume metrics use the full selected abnormal/stable window sets.
+rate,byte_count_total,byte_count,1506350261.0,1112942.0,1505237319.0,1353.484962378992,,,674,674,Rate and volume metrics use the full selected abnormal/stable window sets.
+rate,byte_count_mean,byte_count,2234941.040059347,1651.2492581602373,2233289.790801187,1353.484962378992,,,674,674,Rate and volume metrics use the full selected abnormal/stable window sets.
+top_session_summary,packet_concentration,top_session_packets / packet_count,0.28532863830398114,0.7119496855345911,-0.42662104723061,0.4007707905506449,518754,2264,674,674,Concentration is based on exported per-window top-session packet counts.
+top_session_summary,byte_concentration,top_session_bytes / byte_count,0.626205527639896,0.7437826948753843,-0.11757716723548828,0.8419200015735947,943284860,827787,674,674,Concentration is based on exported per-window top-session byte counts.
+top_session_summary,mean_top_session_packets,top_session_packets,769.6646884272997,3.3590504451038576,766.3056379821958,229.1316254416961,,,674,674,Mean top-session packet count across windows with a reproducible top-session key.
+top_session_summary,unique_top_sessions,top_session,62,265,-203.0,0.2339622641509434,,,674,674,Count of distinct exported top-session keys in each window set.

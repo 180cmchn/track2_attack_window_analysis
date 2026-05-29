@@ -1,0 +1,24 @@
+{
+  "packages": {
+    "matplotlib": "3.10.9",
+    "pandas": "3.0.3",
+    "pytest": "9.0.3",
+    "scapy": "2.7.0",
+    "seaborn": "0.13.2"
+  },
+  "python": {
+    "executable": "/Users/chn/track2_attack_window_analysis/.venv/bin/python",
+    "implementation": "CPython",
+    "platform": "macOS-26.4.1-arm64-arm-64bit-Mach-O",
+    "version": "3.14.4"
+  },
+  "scapy": {
+    "available": true,
+    "version": "2.7.0"
+  },
+  "tshark": {
+    "available": false,
+    "path": null,
+    "version": null
+  }
+}
