@@ -1,0 +1,19 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.so
+
+# Raw capture files should stay outside the project repo.
+*.pcap
+*.pcapng
+
+# Common generated caches/artifacts
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+.VSCodeCounter/
+
+# Keep QA/bootstrap outputs local; final submission artifacts remain tracked.
+results/qa/*
+!results/qa/.gitkeep
